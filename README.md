@@ -75,6 +75,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Financial Cents](https://financial-cents.com/) - Checks files against client requests, renames them and routes them to the appropriate folder.
 - [Ignition](https://www.ignitionapp.com/) - Suggests service pricing when firms prepare proposals and recurring client agreements.
 - [Karbon](https://karbonhq.com/) - Summarizes client communications and helps staff draft email replies.
+- [PickPDF](https://pickpdf.app/) - Makes scanned client documents searchable with OCR and lets accountants ask a local AI model about selected passages.
 
 ## Contributing
 
