@@ -5,6 +5,8 @@
 
 Find AI tools for accounting teams, from capturing receipts to explaining month-end variances. Review outputs against source records and applicable local rules before relying on them.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-ai-for-accountants/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
