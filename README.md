@@ -5,6 +5,8 @@
 
 Find AI tools for accounting teams, from capturing receipts to explaining month-end variances. Review outputs against source records and applicable local rules before relying on them.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-ai-for-accountants/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
@@ -45,7 +47,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Caseware Verity](https://www.caseware.com/) - Uses the firm’s audit methodology to guide work within a client engagement.
 - [DataSnipper](https://www.datasnipper.com/) - Extracts tables from supporting documents into Excel for audit testing.
 - [Fieldguide](https://www.fieldguide.com/) - Combines client evidence requests and substantive testing in a shared audit workspace.
-- [Optro](https://optro.ai/) - Automates control testing and surfaces findings for internal auditors to review.
+- [Optro](https://aws.amazon.com/marketplace/pp/prodview-ysueceaq5qmca) - Automates control testing and surfaces findings for internal auditors to review.
 - [Suralink](https://www.suralink.com/) - Checks financial statements for arithmetic errors and inconsistencies with prior years.
 
 ## Payroll
